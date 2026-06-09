@@ -1,10 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Npgsql;
 
-namespace RENTANI___Aplikasi_Alat_Sewa_Petani.Helpers
+namespace RENTANI.Helpers;
+public class DatabaseHelper
 {
-    internal class DatabaseHelper
+    private static string connString = 
+        "Host=localhost;Port=5432;" +
+        "Database=RENTANI;" +
+        "Username=postgres;" +
+        "Password=jeje123";
+
+    public static NpgsqlConnection GetConnection()
     {
+        return new NpgsqlConnection(connString);
     }
 }
