@@ -24,3 +24,5 @@ catch (Exception ex)
         ex.Message,
         "Gagal Koneksi");
 }
+
+Application.Run(new RENTANI___Aplikasi_Alat_Sewa_Petani.Views.LoginViews());

@@ -3,7 +3,7 @@
     public class KategoriAlat
     {
         public int IdKategori { get; set; }
-        public string NamaKategori { get; set; } // Contoh: 'Traktor', 'Sprayer', Pompa Air'
+        public string NamaKategori { get; set; }
 
         public KategoriAlat() { }
 

@@ -8,11 +8,16 @@ using System.Windows.Forms;
 
 namespace RENTANI___Aplikasi_Alat_Sewa_Petani.Views
 {
-    public partial class Form1 : Form
+    public partial class Dashboard : Form
     {
-        public Form1()
+        public Dashboard()
         {
             InitializeComponent();
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

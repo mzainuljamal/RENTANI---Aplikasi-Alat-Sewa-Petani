@@ -4,16 +4,15 @@
     {
         public int IdAlat { get; set; }
         public int IdPemilik { get; set; }
-        public int? IdKategori { get; set; } // Berhubungan dengan KategoriAlat
+        public int IdKategori { get; set; }
         public string NamaAlat { get; set; }
         public string Deskripsi { get; set; }
         public decimal HargaPerHari { get; set; }
         public int Stok { get; set; }
-        public string Kondisi { get; set; } // 'Baik', 'Rusak', 'Perbaikan'
-        public string GambarPath { get; set; }
-        public string Status { get; set; } // 'Tersedia', 'Disewa', 'Tidak Tersedia'
+        public string Kondisi { get; set; }
+        public byte[] GambarPath { get; set; }
+        public string Status { get; set; } 
 
-        // Relasi Objek (OOP Asosiasi)
         public KategoriAlat Kategori { get; set; }
 
         public Alat() { }
