@@ -1,6 +1,6 @@
 ﻿namespace RENTANI___Aplikasi_Alat_Sewa_Petani.Views
 {
-    partial class Form1
+    partial class Dashboard
     {
         /// <summary>
         /// Required designer variable.
@@ -30,13 +30,17 @@
         {
             SuspendLayout();
             // 
-            // Form1
+            // Dashboard
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1078, 570);
-            Name = "Form1";
-            Text = "Form1";
+            BackgroundImage = Properties.Resources.Beranda;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1007, 644);
+            DoubleBuffered = true;
+            Name = "Dashboard";
+            Text = "BerandaViews";
+            WindowState = FormWindowState.Maximized;
             ResumeLayout(false);
         }
 

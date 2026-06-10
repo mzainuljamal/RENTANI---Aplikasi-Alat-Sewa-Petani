@@ -1,5 +1,5 @@
 ﻿using System;
-using System.Collections.Generic; // WAJIB ada untuk mendukung tipe data List<>
+using System.Collections.Generic;
 
 namespace RENTANI.Models
 {
@@ -17,7 +17,6 @@ namespace RENTANI.Models
             return "Pemilik";
         }
 
-        // PENTING: Pastikan memanggil properti 'NamaAlat', bukan 'Nama'
         public void TambahAlat(Alat a)
         {
             Console.WriteLine($"Alat {a.NamaAlat} berhasil ditambahkan ke inventaris.");
@@ -39,10 +38,6 @@ namespace RENTANI.Models
 
         public decimal LihatPendapatan() => 0;
 
-        // Ditambahkan agar sesuai 100% dengan Class Diagram laporan kamu
-        public void CetakLaporan(DateTime d1, DateTime d2) { }
-
-        // Mengembalikan daftar transaksi penyewaan yang berisi ulasan data rating master
         public List<Penyewaan> LihatUlasan()
         {
             return new List<Penyewaan>();

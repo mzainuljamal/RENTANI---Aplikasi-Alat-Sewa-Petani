@@ -10,7 +10,7 @@ namespace RENTANI.Models
         public decimal Jumlah { get; set; }
         public string BuktiTransfer { get; set; }
         public DateTime TglBayar { get; set; }
-        public string Status { get; set; } // 'Menunggu Konfirmasi', 'Lunas', 'Ditolak'
+        public string Status { get; set; }
 
         public Pembayaran() { }
 
